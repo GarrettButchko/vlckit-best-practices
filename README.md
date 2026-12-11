@@ -16,16 +16,16 @@ An agent skill for building, reviewing, and debugging Apple-platform media playb
 
 ## Installation
 
-### Antigravity / `~/.gemini/config/skills`
+### Recommended (Skills CLI)
 
 ```bash
-git clone https://github.com/garrettbutchko/vlckit-best-practices.git ~/.gemini/config/skills/vlckit-best-practices
+npx skills add GarrettButchko/vlckit-best-practices -g -y
 ```
 
-### Shared Agent Skills (`~/.agents/skills` or project `.agents/skills`)
+### Manual (`git clone`)
 
 ```bash
-git clone https://github.com/garrettbutchko/vlckit-best-practices.git ~/.agents/skills/vlckit-best-practices
+git clone https://github.com/GarrettButchko/vlckit-best-practices.git ~/.agents/skills/vlckit-best-practices
 ```
 
 ## License
